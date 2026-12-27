@@ -1,0 +1,4 @@
+-r requirements.txt
+llama-cpp-python==0.3.38
+llm-smollm2==0.1.2
+psutil>=5

@@ -1,0 +1,26 @@
+id,type,question,expected,gold_page,evidence
+E01,easy,How many credits does Linear Algebra and Calculus (22MTC01) carry?,4,,22MTC01
+E02,easy,How many credits is Optics and Semiconductor Physics (22PYC01)?,3,,22PYC01
+E03,easy,What is the course code of Problem Solving and Programming?,22CSC01,,22CSC01;Problem Solving
+E04,easy,How many credits does the English course 22EGC01 carry?,2,,22EGC01
+E05,easy,What are the CIE and SEE marks for Linear Algebra and Calculus?,CIE 40; SEE 60,,22MTC01;40;60
+E06,easy,What is the course code of Object Oriented Programming?,22CSC03,,22CSC03;Object Oriented
+E07,easy,How many credits does Database Management Systems (22CSC11) carry?,3,,22CSC11
+E08,easy,What is the prerequisite for the English course 22EGC01?,basic English grammar and vocabulary,,22EGC01;Prerequisite
+E09,easy,What is the course code of Data Structures?,22CSC05,,22CSC05;Data Structures
+E10,easy,Is Indian Constitution and Fundamental Principles (22EGM01) a credit course?,"No, it is non-credit",,22EGM01
+H01,hard,What is the total number of credits in Semester I?,20,,22MTC01;22PYC01;Total
+H02,hard,What is the total number of credits in Semester II?,21,,22MTC04;22CYC01;Total
+H03,hard,What is the total number of credits in Semester III?,23,,22MTC07;22CSC15;Total
+H04,hard,"Which carries more credits, Linear Algebra and Calculus or Chemistry?","Linear Algebra and Calculus, 4 against 3",,22MTC01||22CYC01
+H05,hard,What prior knowledge is needed for Database Management Systems?,discrete mathematics; programming; data structures,,22CSC11;Prerequisite
+H06,hard,What should a student already know before taking Operating Systems?,computer architecture; programming fundamentals,,22CSC15;Prerequisite
+H07,hard,What prior programming knowledge does the Data Structures course expect?,"basic programming, such as Python",,22CSC05;Prerequisite
+H08,hard,How do the CIE and SEE marks of the Indian Constitution course differ from those of Operating Systems?,Constitution: SEE 50 only; Operating Systems: CIE 40 and SEE 60,,22EGM01||22CSC15
+H09,hard,What is the vision of the AI and Data Science department?,center of excellence; pioneers and research experts; socio-economic development,,Vision;pioneers
+H10,hard,What areas do the Program Specific Outcomes mention for professional skills?,deep learning; robotics; internet of things; big data,,Robotics;Big Data
+U01,unanswerable,What is the personal mobile number of the Head of the AI and Data Science department?,,,
+U02,unanswerable,What is the annual tuition fee for this B.E. programme?,,,
+U03,unanswerable,What was the average placement salary of the 2025 graduating batch?,,,
+U04,unanswerable,How many hostel rooms does the institute have?,,,
+U05,unanswerable,On what date will the Semester III final examinations be held?,,,
